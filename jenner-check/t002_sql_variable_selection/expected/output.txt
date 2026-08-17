@@ -1,0 +1,51 @@
+
+PROC CONTENTS
+-------------------------------------------------------------------------------
+
+Data Set Name: MS.SASPROJECT
+Observations:  24
+Variables:     20
+
+Variables (in alphabetical order):
+
+  #  Variable                 Type    Len  Format  Label
+---  -----------------------  ----  -----  ------  -----
+  1  Churn                    Char      3          
+  2  CreditRating             Char     10          
+  3  CustomerID                Num      8          
+  4  DroppedBlockedCalls       Num      8          
+  5  DroppedCalls              Num      8          
+  6  Handsets                  Num      8          
+  7  IncomeGroup               Num      8          
+  8  MadeCallToRetentionTeam  Char      3          
+  9  MaritalStatus            Char      7          
+ 10  MonthlyMinutes            Num      8          
+ 11  MonthlyRevenue            Num      8          
+ 12  NewCellphoneUser         Char      3          
+ 13  NotNewCellphoneUser      Char      3          
+ 14  Occupation               Char     12          
+ 15  OffPeakCallsInOut         Num      8          
+ 16  PeakCallsInOut            Num      8          
+ 17  RespondsToMailOffers     Char      3          
+ 18  RetentionCalls            Num      8          
+ 19  ServiceArea              Char      9          
+ 20  TotalRecurringCharge      Num      8          
+
+-------------------------------------------------------------------------------
+
+
+  Obs  CustomerID  Churn  IncomeGroup  CreditRating    Occupation  MaritalStatus  MonthlyRevenue  MonthlyMinutes  DroppedCalls  ServiceArea  Handsets  RetentionCalls  NewCellphoneUser  NotNewCellphoneUser  MadeCallToRetentionTeam  PeakCallsInOut  OffPeakCallsInOut  TotalRecurringCharge  DroppedBlockedCalls  RespondsToMailOffers
+-----  ----------  -----  -----------  ------------  ------------  -------------  --------------  --------------  ------------  -----------  --------  --------------  ----------------  -------------------  -----------------------  --------------  -----------------  --------------------  -------------------  --------------------
+    1     3000002  Yes              4  1-Highest     Professional  No                         24             219           0.7  SEAPOR503           2               1  No                No                   Yes                                  58                 24                    22                  1.3  Yes
+    2     3000010  Yes              5  4-Medium      Professional  Yes                     16.99              10           0.3  PITHOM412           2               0  Yes               No                   No                                    5                  1                    17                  0.3  Yes
+    3     3000022  No               6                Other         No                      82.28            1312            52  PITHOM412           9               0  Yes               No                   No                                555.7              303.7                    75                 59.7  Yes
+    4     3000026  Yes              9  1-Highest     Professional  Yes                     17.14               0             0  OKCTUL918           4               0  No                Yes                  No                                    0                  0                    17                    0  Yes
+    5     3000030  No               1  3-Good        Other         Yes                         .             682             9  OKCTUL918           3               0  Yes               No                   No                                 33.3                 53                    52                 10.7  No
+    6     3000038  No               9  1-Highest     Self          Yes                     31.66              26             0  OKCTUL918           2               0  No                Yes                  No                                  1.7                1.7                    30                    1  Yes
+    7     3000042  No               6  1-Highest     Professional  No                      62.13              98             0  OKCOKC405           3               0  Yes               No                   No                                  7.7                7.3                    66                  0.3  Yes
+    8     3000046  No               9  1-Highest     Other         Yes                      35.3              24             0  SANMCA210           4               0  Yes               No                   No                                  9.3                1.7                    35                    0  No
+    9     3000050  No               5  3-Good        Professional  No                         81            1056             0  PITHOM412           9               0  Yes               No                   No                                    0                  0                    75                    0  No
+   10     3000054  No               7  1-Highest     Other         Unknown                 25.23               2             0  SANMCA210           2               0  Yes               No                   No                                  0.7                0.7                    25                    0  No
+
+... 14 more observations (showing 10 of 24)
+

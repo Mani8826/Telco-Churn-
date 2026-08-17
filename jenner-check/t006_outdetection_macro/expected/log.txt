@@ -1,0 +1,43 @@
+NOTE: Option OBS changed to 100.
+NOTE: Library MS assigned path=./work.
+NOTE: DATA MS.SASPROJECT
+
+NOTE: Processing inline DATALINES (5 lines)
+
+NOTE: Read 5 rows from DATALINES.
+NOTE: Wrote MS.SASPROJECT (5 rows, 20 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC MEANS
+NOTE: Output dataset MS.SASPROJECT_O has 1 observations and 5 variables.
+NOTE: PROC MEANS statement used.
+NOTE: DATA MS.TEMP_O
+
+
+NOTE: Read 5 rows from MS.SASPROJECT.
+NOTE: Wrote MS.TEMP_O (5 rows, 22 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=MS.TEMP_O
+
+NOTE: PROC PRINT completed: 5 observations printed, 22 variables
+NOTE: PROC SQL 
+
+NOTE: Table MS.SASPROJECT_O1 created.
+NOTE: PROC SQL statement used.
+NOTE: DATA MS.SASPROJECT_O2
+
+
+NOTE: Read 25 rows from MS.SASPROJECT_O1.
+NOTE: Wrote MS.SASPROJECT_O2 (25 rows, 24 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SQL 
+
+NOTE: Table MS.SASPROJECT_O3 created.
+NOTE: PROC SQL statement used.
+NOTE: PROC PRINT data=MS.SASPROJECT_O3
+

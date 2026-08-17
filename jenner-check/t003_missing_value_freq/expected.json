@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-08-17T12:33:50Z",
+  "_captured_run_id": "r_97256df8ca5a435b96dc88365a80ff1e",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "FORMAT $missfmt defined (2 ranges).",
+    "FORMAT missfmt defined (2 ranges).",
+    "PROC FREQ statement used."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

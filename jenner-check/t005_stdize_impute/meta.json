@@ -1,0 +1,7 @@
+{
+  "bundle": "t005_stdize_impute",
+  "source_file": "SAS PROJECT.sas",
+  "source_blob_sha": "593283f06d3de797c3763b2f92590e47247e24fc",
+  "source_commit": "42eba2260867e7bedf28607b5ac86337de542b2d",
+  "notes": "Covers the 'TREATING MISSING VALUES' block: PROC STDIZE METHOD=MEAN MISSING=MEAN REPONLY on MonthlyRevenue/MonthlyMinutes/Handsets, followed by the PROC MEANS re-check the author used to confirm the imputation worked. MS.SASPROJECT is rebuilt from an inline sample of the repo's own CSV with a missing MonthlyRevenue and a missing Handsets cell, so N Miss goes from >0 to 0 across the two PROC MEANS calls exactly as the author intended to demonstrate."
+}

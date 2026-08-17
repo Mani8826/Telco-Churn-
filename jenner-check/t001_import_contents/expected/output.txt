@@ -1,0 +1,68 @@
+
+PROC CONTENTS
+-------------------------------------------------------------------------------
+
+Data Set Name: MS.TELECO_CHURN
+Observations:  25
+Variables:     20
+
+Variables (in alphabetical order):
+
+  #  Variable                 Type    Len  Format  Label
+---  -----------------------  ----  -----  ------  -----
+  1  Churn                    Char      3          
+  2  CreditRating             Char     10          
+  3  CustomerID                Num      8          
+  4  DroppedBlockedCalls       Num      8          
+  5  DroppedCalls              Num      8          
+  6  Handsets                  Num      8          
+  7  IncomeGroup               Num      8          
+  8  MadeCallToRetentionTeam  Char      3          
+  9  MaritalStatus            Char      7          
+ 10  MonthlyMinutes            Num      8          
+ 11  MonthlyRevenue            Num      8          
+ 12  NewCellphoneUser         Char      3          
+ 13  NotNewCellphoneUser      Char      3          
+ 14  Occupation               Char     12          
+ 15  OffPeakCallsInOut         Num      8          
+ 16  PeakCallsInOut            Num      8          
+ 17  RespondsToMailOffers     Char      3          
+ 18  RetentionCalls            Num      8          
+ 19  ServiceArea              Char      9          
+ 20  TotalRecurringCharge      Num      8          
+
+-------------------------------------------------------------------------------
+
+
+PROC CONTENTS
+-------------------------------------------------------------------------------
+
+Data Set Name: MS.TELECO_CHURN
+Observations:  25
+Variables:     20
+
+Variables:
+
+  Churn
+  CreditRating
+  Occupation
+  MaritalStatus
+  ServiceArea
+  NewCellphoneUser
+  NotNewCellphoneUser
+  MadeCallToRetentionTeam
+  RespondsToMailOffers
+  CustomerID
+  IncomeGroup
+  MonthlyRevenue
+  MonthlyMinutes
+  DroppedCalls
+  Handsets
+  RetentionCalls
+  PeakCallsInOut
+  OffPeakCallsInOut
+  TotalRecurringCharge
+  DroppedBlockedCalls
+
+-------------------------------------------------------------------------------
+

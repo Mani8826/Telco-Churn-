@@ -1,0 +1,18 @@
+{
+  "_captured_at": "2026-08-17T12:26:50Z",
+  "_captured_run_id": "r_69c38cc429d54c598ca3dbb7e059b9cc",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "PROC STDIZE: Wrote 25 rows to MS.SASPROJECT_MEAN",
+    "PROC MEANS statement used."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

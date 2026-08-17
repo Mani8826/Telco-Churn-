@@ -1,0 +1,7 @@
+{
+  "bundle": "t006_outdetection_macro",
+  "source_file": "SAS PROJECT.sas",
+  "source_blob_sha": "593283f06d3de797c3763b2f92590e47247e24fc",
+  "source_commit": "42eba2260867e7bedf28607b5ac86337de542b2d",
+  "notes": "Covers the %OUTDETECTION macro definition (quartile PROC MEANS -> DATA step limits -> PROC SQL cartesian join -> classification DATA step -> PROC SQL filter -> PROC PRINT), macro body unmodified. The repo's own invocation is %OUTDETECTION; with no args, so this bundle supplies DATA=MS.SASPROJECT, VARNAME=MonthlyRevenue as the caller so the macro's logic actually executes end to end. MS.SASPROJECT is rebuilt from an inline sample of the repo's own CSV. Note: the macro's own LOWER_LIMIT/UPPER_LIMIT DATA step never merges in the PROC MEANS output (Q1/Q3/IQR), so those columns come out missing and the final filtered table is empty -- that is the source script's own logic gap, faithfully reproduced by the engine, not an execution failure."
+}
