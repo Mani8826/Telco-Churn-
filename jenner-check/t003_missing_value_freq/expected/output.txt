@@ -1,0 +1,103 @@
+                                           Identify number of missing values
+
+                                                  The MEANS Procedure
+
+ Variable                    N   N Miss
+ --------------------------------------
+ CustomerID                 25        0
+ IncomeGroup                25        0
+ MonthlyRevenue             24        1
+ MonthlyMinutes             24        1
+ DroppedCalls               25        0
+ Handsets                   25        0
+ RetentionCalls             25        0
+ PeakCallsInOut             25        0
+ OffPeakCallsInOut          25        0
+ TotalRecurringCharge       25        0
+ DroppedBlockedCalls        25        0
+ --------------------------------------
+
+                                                   The FREQ Procedure
+
+Churn          Frequency
+-------------------------
+Not Missing           25
+
+CreditRating    Frequency
+--------------------------
+Missing                 1
+Not Missing            24
+
+Occupation     Frequency
+-------------------------
+Not Missing           25
+
+MaritalStatus    Frequency
+---------------------------
+Not Missing             25
+
+ServiceArea    Frequency
+-------------------------
+Not Missing           25
+
+NewCellphoneUser    Frequency
+------------------------------
+Not Missing                25
+
+NotNewCellphoneUser    Frequency
+---------------------------------
+Not Missing                   25
+
+MadeCallToRetentionTeam    Frequency
+-------------------------------------
+Not Missing                       25
+
+RespondsToMailOffers    Frequency
+----------------------------------
+Not Missing                    25
+
+CustomerID     Frequency
+-------------------------
+Not Missing           25
+
+IncomeGroup    Frequency
+-------------------------
+Not Missing           25
+
+MonthlyRevenue    Frequency
+----------------------------
+.                         1
+Not Missing              24
+
+MonthlyMinutes    Frequency
+----------------------------
+.                         1
+Not Missing              24
+
+DroppedCalls    Frequency
+--------------------------
+Not Missing            25
+
+Handsets       Frequency
+-------------------------
+Not Missing           25
+
+RetentionCalls    Frequency
+----------------------------
+Not Missing              25
+
+PeakCallsInOut    Frequency
+----------------------------
+Not Missing              25
+
+OffPeakCallsInOut    Frequency
+-------------------------------
+Not Missing                 25
+
+TotalRecurringCharge    Frequency
+----------------------------------
+Not Missing                    25
+
+DroppedBlockedCalls    Frequency
+---------------------------------
+Not Missing                   25

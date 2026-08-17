@@ -1,0 +1,44 @@
+NOTE: Option OBS changed to 100.
+NOTE: Library MS assigned path=./work.
+NOTE: DATA MS.TELECO_CHURN
+
+NOTE: Processing inline DATALINES (25 lines)
+
+NOTE: Read 25 rows from DATALINES.
+NOTE: Wrote MS.TELECO_CHURN (25 rows, 20 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SQL 
+
+NOTE: SQL table MS.TELECO_CHURN was created like:
+create table MS.TELECO_CHURN
+ (
+ Churn char(3),
+ CreditRating char(10),
+ Occupation char(12),
+ MaritalStatus char(7),
+ ServiceArea char(9),
+ NewCellphoneUser char(3),
+ NotNewCellphoneUser char(3),
+ MadeCallToRetentionTeam char(3),
+ RespondsToMailOffers char(3),
+ CustomerID num,
+ IncomeGroup num,
+ MonthlyRevenue num,
+ MonthlyMinutes num,
+ DroppedCalls num,
+ Handsets num,
+ RetentionCalls num,
+ PeakCallsInOut num,
+ OffPeakCallsInOut num,
+ TotalRecurringCharge num,
+ DroppedBlockedCalls num
+ );
+NOTE: PROC SQL statement used.
+NOTE: PROC CONTENTS data=MS.TELECO_CHURN
+
+NOTE: PROC CONTENTS completed: 25 observations, 20 variables
+NOTE: PROC CONTENTS data=MS.TELECO_CHURN
+
+NOTE: PROC CONTENTS completed: 25 observations, 20 variables

@@ -1,0 +1,21 @@
+NOTE: Option OBS changed to 100.
+NOTE: Library MS assigned path=./work.
+NOTE: DATA MS.TELECO_CHURN
+
+NOTE: Processing inline DATALINES (25 lines)
+
+NOTE: Read 25 rows from DATALINES.
+NOTE: Wrote MS.TELECO_CHURN (25 rows, 20 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SQL 
+
+NOTE: Table MS.SASPROJECT created.
+NOTE: PROC SQL statement used.
+NOTE: PROC CONTENTS data=MS.SASPROJECT
+
+NOTE: PROC CONTENTS completed: 24 observations, 20 variables
+NOTE: PROC PRINT data=MS.SASPROJECT
+
+NOTE: PROC PRINT completed: 10 observations printed, 20 variables

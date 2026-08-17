@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_missing_value_freq",
+  "source_file": "SAS PROJECT.sas",
+  "source_blob_sha": "593283f06d3de797c3763b2f92590e47247e24fc",
+  "source_commit": "42eba2260867e7bedf28607b5ac86337de542b2d",
+  "notes": "Covers the 'IDENTIYFIY NUMBER OF MISSING VALUES IN DATA' block: PROC MEANS MISSING N NMISS, the PROC FORMAT $missfmt/missfmt value definitions, and the PROC FREQ over _CHAR_/_NUMERIC_ with those formats applied, unmodified. MS.TELECO_CHURN is rebuilt from an inline sample of the repo's own CSV with a missing CreditRating cell (character) and missing MonthlyRevenue/MonthlyMinutes cells (numeric), so the missing-value audit has real gaps to report."
+}

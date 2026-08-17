@@ -1,0 +1,7 @@
+{
+  "bundle": "t007_sgplot_churn",
+  "source_file": "SAS PROJECT.sas",
+  "source_blob_sha": "593283f06d3de797c3763b2f92590e47247e24fc",
+  "source_commit": "42eba2260867e7bedf28607b5ac86337de542b2d",
+  "notes": "Covers the PROC SGPLOT VBAR Churn chart (the ODS-graphics bar chart of churn distribution the author placed right after the PROC GCHART VBAR3D version), unmodified. MS.SASPROJECT is rebuilt from an inline sample of the repo's own CSV across the same 20 columns used elsewhere in the script."
+}

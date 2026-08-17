@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_import_contents",
+  "source_file": "SAS PROJECT.sas",
+  "source_blob_sha": "593283f06d3de797c3763b2f92590e47247e24fc",
+  "source_commit": "42eba2260867e7bedf28607b5ac86337de542b2d",
+  "notes": "Covers the LIBNAME MS + PROC IMPORT of the repo's Telco Churn CSV into MS.TELECO_CHURN, plus PROC SQL DESCRIBE TABLE and the two PROC CONTENTS calls, all unmodified from the source script. The external DATAFILE= is replaced with an equivalent inline DATA step reading 25 rows sampled from the repo's own 'Telco Churn Data (1).csv' across the same 20 columns the rest of the script analyzes."
+}

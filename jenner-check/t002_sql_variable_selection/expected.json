@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-08-17T12:24:04Z",
+  "_captured_run_id": "r_068265fe3c8d42b39c01083161949e98",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "Table MS.SASPROJECT created.",
+    "PROC CONTENTS completed: 24 observations, 20 variables",
+    "PROC PRINT completed: 10 observations printed, 20 variables"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

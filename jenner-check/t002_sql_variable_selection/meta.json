@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_sql_variable_selection",
+  "source_file": "SAS PROJECT.sas",
+  "source_blob_sha": "593283f06d3de797c3763b2f92590e47247e24fc",
+  "source_commit": "42eba2260867e7bedf28607b5ac86337de542b2d",
+  "notes": "Covers the 'VARAIBLES SELECTIONS FOR STUDY FRAMEWORK/CONCEPTUAL FRAMWORK' PROC SQL CREATE TABLE step (MS.SASPROJECT from MS.TELECO_CHURN), unmodified: same column list, same INPUT(MonthlyRevenue/MonthlyMinutes, BEST12.) re-typing, same WHERE CHURN NE \"NA\" filter. MS.TELECO_CHURN is rebuilt from an inline sample of the repo's own CSV with MonthlyRevenue/MonthlyMinutes read as character (as PROC IMPORT would produce), and one row's Churn set to \"NA\" so the WHERE filter has real work to do (25 rows in, 24 out)."
+}

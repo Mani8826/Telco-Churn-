@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_means_stats",
+  "source_file": "SAS PROJECT.sas",
+  "source_blob_sha": "593283f06d3de797c3763b2f92590e47247e24fc",
+  "source_commit": "42eba2260867e7bedf28607b5ac86337de542b2d",
+  "notes": "Covers the 'Xs - Continuous varabiles' PROC MEANS block (N NMISS MIN MEAN STD MAX RANGE on MonthlyRevenue and MonthlyMinutes), unmodified. MS.SASPROJECT is rebuilt from an inline sample of the repo's own CSV with one missing MonthlyRevenue cell so N Miss has something real to report."
+}

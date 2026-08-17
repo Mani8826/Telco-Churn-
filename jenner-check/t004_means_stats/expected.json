@@ -1,0 +1,17 @@
+{
+  "_captured_at": "2026-08-17T12:25:58Z",
+  "_captured_run_id": "r_32e4123f8c8d4dcaa646e7308b10f4a5",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "PROC MEANS statement used."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}
